@@ -1,0 +1,42 @@
+<Window x:Class="Porject_ICT_ReactionTimeGame.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Reactietijdspel" Height="690" Width="400"
+        Background="#202030" Closed="Window_Closed">
+    <StackPanel Margin="20">
+        <TextBlock Text="RACE REACTIESPEL" FontSize="28" FontWeight="Bold"
+                   Foreground="Red" HorizontalAlignment="Center" Margin="0,0,0,15"/>
+
+        <TextBlock Text="Kies COM-poort:" Foreground="White" Margin="0,0,0,5"/>
+        <ComboBox x:Name="cmbPoorten" Height="28" Margin="0,0,0,8"/>
+        <Button x:Name="btnVerbinden" Content="Verbinden" Height="30"
+                Background="LightSkyBlue" Click="btnVerbinden_Click"/>
+
+        <Button x:Name="btnStart" Content="START SPEL" Height="55" FontSize="22"
+                Background="Red" Foreground="White" Margin="0,15,0,0"
+                IsEnabled="False" Click="btnStart_Click"/>
+
+        <TextBlock Text="Druk op de bovenste knop (SW1) zodra alle lampjes uitgaan."
+                   Foreground="LightGray" TextWrapping="Wrap" TextAlignment="Center"
+                   Margin="0,10,0,0"/>
+
+        <TextBlock x:Name="txtMelding" Text="Niet verbonden" FontSize="20"
+                   Foreground="White" HorizontalAlignment="Center" Margin="0,15,0,0"/>
+        <TextBlock x:Name="txtTijd" Text="- ms" FontSize="40"
+                   Foreground="White" HorizontalAlignment="Center"/>
+        <TextBlock x:Name="txtVorige" Text="Vorige tijd: -"
+                   Foreground="LightGray" HorizontalAlignment="Center" Margin="0,5,0,20"/>
+
+        <TextBlock Text="TOP 3" FontSize="22" FontWeight="Bold"
+                   Foreground="White" HorizontalAlignment="Center"/>
+        <TextBlock x:Name="txtTop1" Text="1.  -" FontSize="24"
+                   Foreground="Gold" HorizontalAlignment="Center"/>
+        <TextBlock x:Name="txtTop2" Text="2.  -" FontSize="22"
+                   Foreground="Silver" HorizontalAlignment="Center"/>
+        <TextBlock x:Name="txtTop3" Text="3.  -" FontSize="20"
+                   Foreground="Orange" HorizontalAlignment="Center"/>
+
+        <Button x:Name="btnReset" Content="Resultaten wissen" Height="28"
+                Margin="0,15,0,0" Click="btnReset_Click"/>
+    </StackPanel>
+</Window>
